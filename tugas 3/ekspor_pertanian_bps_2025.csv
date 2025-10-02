@@ -1,0 +1,99 @@
+Komoditas,Bulan,Nilai_Ekspor_Juta_USD,Total_Tahunan,Kategori_Ekspor
+Sayur-sayuran,Januari,4.5,179.0,
+Sayur-sayuran,Februari,9.9,179.0,Rendah
+Sayur-sayuran,Maret,7.0,179.0,Rendah
+Sayur-sayuran,April,29.0,179.0,Sedang
+Sayur-sayuran,Mei,49.4,179.0,Sedang
+Sayur-sayuran,Juni,51.5,179.0,Tinggi
+Sayur-sayuran,Juli,27.7,179.0,Sedang
+Tembakau,Januari,2.2,41.7,Rendah
+Tembakau,Februari,4.6,41.7,Rendah
+Tembakau,Maret,9.5,41.7,Rendah
+Tembakau,April,2.7,41.7,
+Tembakau,Mei,2.6,41.7,Rendah
+Tembakau,Juni,5.7,41.7,Rendah
+Tembakau,Juli,14.4,41.7,Sedang
+Jagung,Januari,0.4,4.5,Rendah
+Jagung,Februari,0.4,4.5,Rendah
+Jagung,Maret,0.1,4.5,Rendah
+Jagung,April,0.1,4.5,Rendah
+Jagung,Mei,,4.5,Rendah
+Jagung,Juni,2.6,4.5,Rendah
+Jagung,Juli,0.8,4.5,Rendah
+Kopi,Januari,168.9,1342.4,Tinggi
+Kopi,Februari,184.5,1342.4,Tinggi
+Kopi,Maret,200.8,1342.4,Tinggi
+Kopi,April,152.1,1342.4,Tinggi
+Kopi,Mei,208.2,1342.4,Tinggi
+Kopi,Juni,219.3,1342.4,Tinggi
+Kopi,Juli,208.6,1342.4,Tinggi
+"Tanaman Obat, Aromatik, dan Rempah-Rempah",Januari,33.9,371.0,Sedang
+"Tanaman Obat, Aromatik, dan Rempah-Rempah",Februari,38.5,371.0,Sedang
+"Tanaman Obat, Aromatik, dan Rempah-Rempah",Maret,63.1,371.0,Tinggi
+"Tanaman Obat, Aromatik, dan Rempah-Rempah",April,46.8,371.0,Sedang
+"Tanaman Obat, Aromatik, dan Rempah-Rempah",Mei,67.5,371.0,Tinggi
+"Tanaman Obat, Aromatik, dan Rempah-Rempah",Juni,58.3,371.0,Tinggi
+"Tanaman Obat, Aromatik, dan Rempah-Rempah",Juli,62.9,371.0,Tinggi
+Lada Hitam,Januari,14.3,55.3,Sedang
+Lada Hitam,Februari,8.5,55.3,Rendah
+Lada Hitam,Maret,7.8,55.3,Rendah
+Lada Hitam,April,8.0,55.3,Rendah
+Lada Hitam,Mei,4.9,55.3,Rendah
+Lada Hitam,Juni,,55.3,Rendah
+Lada Hitam,Juli,5.3,55.3,Rendah
+Lada Putih,Januari,13.0,79.1,
+Lada Putih,Februari,15.1,79.1,Sedang
+Lada Putih,Maret,13.7,79.1,Sedang
+Lada Putih,April,10.7,79.1,Sedang
+Lada Putih,Mei,12.9,79.1,Sedang
+Lada Putih,Juni,6.6,79.1,Rendah
+Lada Putih,Juli,7.1,79.1,Rendah
+Biji Kakao,Januari,6.6,51.5,Rendah
+Biji Kakao,Februari,8.0,51.5,Rendah
+Biji Kakao,Maret,4.7,51.5,Rendah
+Biji Kakao,April,8.2,51.5,Rendah
+Biji Kakao,Mei,8.4,51.5,Rendah
+Biji Kakao,Juni,8.0,51.5,Rendah
+Biji Kakao,Juli,7.6,51.5,Rendah
+Buah-buahan Tahunan,Januari,93.0,461.7,Tinggi
+Buah-buahan Tahunan,Februari,84.0,461.7,Tinggi
+Buah-buahan Tahunan,Maret,59.5,461.7,Tinggi
+Buah-buahan Tahunan,April,54.2,461.7,Tinggi
+Buah-buahan Tahunan,Mei,72.8,461.7,Tinggi
+Buah-buahan Tahunan,Juni,40.3,461.7,Sedang
+Buah-buahan Tahunan,Juli,,461.7,Tinggi
+Sarang Burung,Januari,50.1,260.1,Tinggi
+Sarang Burung,Februari,42.8,260.1,
+Sarang Burung,Maret,52.9,260.1,Tinggi
+Sarang Burung,April,20.6,260.1,Sedang
+Sarang Burung,Mei,37.3,260.1,Sedang
+Sarang Burung,Juni,26.0,260.1,Sedang
+Sarang Burung,Juli,30.4,260.1,Sedang
+Hasil Hutan Bukan Kayu Lainnya,Januari,0.3,1.7,Rendah
+Hasil Hutan Bukan Kayu Lainnya,Februari,0.2,1.7,Rendah
+Hasil Hutan Bukan Kayu Lainnya,Maret,0.3,1.7,Rendah
+Hasil Hutan Bukan Kayu Lainnya,April,0.2,1.7,Rendah
+Hasil Hutan Bukan Kayu Lainnya,Mei,0.3,1.7,Rendah
+Hasil Hutan Bukan Kayu Lainnya,Juni,0.2,1.7,Rendah
+Hasil Hutan Bukan Kayu Lainnya,Juli,0.2,1.7,Rendah
+Ikan Segar/Dingin Hasil Tangkapan,Januari,13.8,125.0,Sedang
+Ikan Segar/Dingin Hasil Tangkapan,Februari,12.1,125.0,Sedang
+Ikan Segar/Dingin Hasil Tangkapan,Maret,13.9,125.0,Sedang
+Ikan Segar/Dingin Hasil Tangkapan,April,10.3,125.0,Sedang
+Ikan Segar/Dingin Hasil Tangkapan,Mei,,125.0,Sedang
+Ikan Segar/Dingin Hasil Tangkapan,Juni,48.5,125.0,Sedang
+Ikan Segar/Dingin Hasil Tangkapan,Juli,12.3,125.0,
+Rumput Laut dan Ganggang Lainnya,Januari,13.7,101.8,Sedang
+Rumput Laut dan Ganggang Lainnya,Februari,13.5,101.8,Sedang
+Rumput Laut dan Ganggang Lainnya,Maret,14.8,101.8,Sedang
+Rumput Laut dan Ganggang Lainnya,April,13.5,101.8,Sedang
+Rumput Laut dan Ganggang Lainnya,Mei,15.3,101.8,Sedang
+Rumput Laut dan Ganggang Lainnya,Juni,12.7,101.8,Sedang
+Rumput Laut dan Ganggang Lainnya,Juli,18.3,101.8,Sedang
+Lainnya,Januari,132.6,889.2,Tinggi
+Lainnya,Februari,142.2,889.2,Tinggi
+Lainnya,Maret,127.1,889.2,Tinggi
+Lainnya,April,,889.2,Tinggi
+Lainnya,Mei,140.5,889.2,Tinggi
+Lainnya,Juni,100.7,889.2,Tinggi
+Lainnya,Juli,122.7,889.2,Tinggi

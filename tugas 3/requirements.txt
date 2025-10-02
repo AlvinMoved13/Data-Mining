@@ -1,0 +1,17 @@
+# Data Preprocessing - Tugas Minggu ke-3
+# Data Mining Requirements
+
+# Core data manipulation and analysis
+numpy>=1.21.0
+pandas>=1.3.0
+
+# Machine learning and preprocessing
+scikit-learn>=1.0.0
+
+# Additional utilities (optional but recommended)
+matplotlib>=3.5.0
+seaborn>=0.11.0
+jupyter>=1.0.0
+
+# For saving models and objects
+pickle-mixin>=1.0.2

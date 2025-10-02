@@ -1,0 +1,9 @@
+Name,Gender,Age,City,Study_Hours,Attendance,Grade
+Alice,Female,20.0,Jakarta,5.5,85.0,A
+Bob,Male,22.0,Bandung,3.2,70.0,B
+Charlie,Male,,Jakarta,7.8,90.0,A
+David,,23.0,Surabaya,,88.0,B
+Eve,Female,21.0,Bandung,6.1,,A
+Frank,Male,24.0,,4.5,75.0,C
+Grace,Female,22.0,Jakarta,8.2,95.0,A
+Henry,Male,20.0,Surabaya,3.9,68.0,C
